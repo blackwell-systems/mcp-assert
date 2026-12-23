@@ -1,9 +1,9 @@
 pip=28203
 pytest=11306
-npm=3941
-vitest=2422
-jest=1938
-bun=1615
-gh=13370
+npm=3946
+vitest=2425
+jest=1943
+bun=1618
+gh=13384
 packagist=0
 docker=2629
